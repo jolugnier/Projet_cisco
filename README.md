@@ -10,6 +10,8 @@ Mettre en place une infrastructure réseau segmentée en plusieurs VLAN et confi
 - Configuration du routeur en mode **Router-on-a-Stick** (sous-interfaces).
 - Vérification et validation de la connectivité via des tests de ping.
 
+  ## Fichier du projet
+
 - [routage_intervlan.pkt](routage_intervlan.pkt)
 
 
