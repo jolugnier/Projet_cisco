@@ -3,10 +3,10 @@
 ## Objectif du TP
 Mettre en place une infrastructure réseau segmentée en plusieurs VLAN et configurer le routage inter-VLAN afin de permettre la communication entre les différents départements tout en gardant une isolation logique du trafic.
 
-## 🛠Compétences mises en œuvre
+## Compétences mises en œuvre
 - Conception d’un plan d’adressage IP par VLAN.
 - Configuration des VLANs sur un switch Cisco.
-- Mise en place d’un lien **trunk 802.1Q** entre switch et routeur.
+- Mise en place d’un lien entre switch et routeur.
 - Configuration du routeur en mode **Router-on-a-Stick** (sous-interfaces).
 - Vérification et validation de la connectivité via des tests de ping.
 
