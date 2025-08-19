@@ -10,9 +10,6 @@ Mettre en place une infrastructure réseau segmentée en plusieurs VLAN et confi
 - Configuration du routeur en mode **Router-on-a-Stick** (sous-interfaces).
 - Vérification et validation de la connectivité via des tests de ping.
 
-## Contenu
-- **routage_intervlan.pkt** : fichier Packet Tracer avec la configuration complète du TP.
-
 ## Résultat attendu
 - Chaque PC peut communiquer avec les machines d’un autre VLAN via le routeur.
 - Le réseau est segmenté logiquement, ce qui facilite la sécurité et l’administration.
